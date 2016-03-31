@@ -1,0 +1,1 @@
+This page is intended to distill survey information which will provide direction for the app. The survey was sent out to people above age 55 to determine what information the aging population would like to have available from their SafeStep devices.
